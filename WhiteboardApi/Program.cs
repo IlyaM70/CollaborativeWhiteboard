@@ -45,3 +45,6 @@ app.MapHub<WhiteboardHub>("/whiteboardHub");
 app.MapControllers();
 
 app.Run();
+
+//access for integration tests
+public partial class Program { }
